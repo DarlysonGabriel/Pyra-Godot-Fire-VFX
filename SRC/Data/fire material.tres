@@ -1,13 +1,10 @@
 [gd_resource type="StandardMaterial3D" format=3 uid="uid://c6r27be3ix682"]
 
-[ext_resource type="Texture2D" uid="uid://cri5k2nkt212b" path="res://image (2).png" id="1_pef4s"]
-
 [resource]
 transparency = 1
 shading_mode = 0
 vertex_color_use_as_albedo = true
 vertex_color_is_srgb = true
-albedo_texture = ExtResource("1_pef4s")
 albedo_texture_force_srgb = true
 billboard_mode = 3
 billboard_keep_scale = true
