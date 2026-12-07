@@ -1,3 +1,11 @@
 [gd_scene format=3 uid="uid://ctdipl17vgypq"]
 
+[ext_resource type="Material" uid="uid://21vb7oklk33o" path="res://SRC/Data/Fire_sistem.tres" id="1_cgjaj"]
+[ext_resource type="QuadMesh" uid="uid://dh6uu5ymp6k46" path="res://SRC/Data/Fire_material.tres" id="2_ugeaa"]
+
 [node name="Word" type="Node3D" unique_id=164871341]
+
+[node name="GPUParticles3D" type="GPUParticles3D" parent="." unique_id=254761738]
+amount = 50
+process_material = ExtResource("1_cgjaj")
+draw_pass_1 = ExtResource("2_ugeaa")
