@@ -1,10 +1,14 @@
 [gd_resource type="StandardMaterial3D" format=3 uid="uid://c6r27be3ix682"]
 
+[ext_resource type="Texture2D" uid="uid://b0ssl28h48e2i" path="res://ASSETS/Textures/fire_T.png" id="1_hqxdl"]
+
 [resource]
 transparency = 1
+cull_mode = 2
 shading_mode = 0
 vertex_color_use_as_albedo = true
 vertex_color_is_srgb = true
+albedo_texture = ExtResource("1_hqxdl")
 albedo_texture_force_srgb = true
 billboard_mode = 3
 billboard_keep_scale = true

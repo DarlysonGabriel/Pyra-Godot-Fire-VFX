@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://ctdipl17vgypq"]
 
 [ext_resource type="Material" uid="uid://c6r27be3ix682" path="res://SRC/Data/fire material.tres" id="1_cgjaj"]
+[ext_resource type="Material" uid="uid://dtdgefnva6uhk" path="res://SRC/Data/fire part.tres" id="2_ugeaa"]
 
 [sub_resource type="QuadMesh" id="QuadMesh_5lso5"]
 
@@ -9,4 +10,6 @@
 [node name="GPUParticles3D" type="GPUParticles3D" parent="." unique_id=254761738]
 material_override = ExtResource("1_cgjaj")
 amount = 50
+randomness = 0.12
+process_material = ExtResource("2_ugeaa")
 draw_pass_1 = SubResource("QuadMesh_5lso5")
